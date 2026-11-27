@@ -59,7 +59,7 @@ plugins:
 
 author:
   name   : "Yashasvi Chauhan"
-  avatar : "/assets/images/IMG_3308.jpg"
+  avatar : "/assets/images/Portrait.png"
   bio    : "My awesome biography constrained to a sentence or two goes here."
   links:
     - label: "Website"
