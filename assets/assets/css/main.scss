@@ -1,0 +1,19 @@
+---
+# Front matter: the two --- lines are required so Jekyll compiles this file
+---
+
+@charset "utf-8";
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+/* Page background (soft cream) */
+body {
+  background-color: #f5f1e8;
+}
+
+/* Keep top bar and footer consistent with the page */
+.masthead,
+.page__footer {
+  background-color: #f5f1e8;
+}
