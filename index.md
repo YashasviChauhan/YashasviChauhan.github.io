@@ -3,6 +3,7 @@ title: "About"
 permalink: /
 layout: single
 author_profile: true
+classes: wide
 ---
 
 I am an Electrical & Electronics Engineer focused on nonlinear control systems and complex network synchronization. My research establishes unified, contraction-based frameworks for stability under switching, impulsive, and pinning control, advancing high-energy laser (HEL) directed energy systems.
