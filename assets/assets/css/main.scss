@@ -1,5 +1,5 @@
 ---
-# Front matter: the two --- lines are required so Jekyll compiles this file
+# Front matter: the two --- lines are required
 ---
 
 @charset "utf-8";
@@ -7,13 +7,9 @@
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
 @import "minimal-mistakes";
 
-/* Page background (Light sage) */
-body {
-  background-color: #0f172a; /* Replace with your preferred hex color */
-  color: #f8fafc;            /* Update text color so it stays readable */
-}
-/* Keep top bar and footer consistent with the page */
+html,
+body,
 .masthead,
 .page__footer {
-  background-color: #eef3ee;
+  background-color: #f5f1e8 !important;
 }
