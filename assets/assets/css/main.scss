@@ -7,13 +7,13 @@
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
 @import "minimal-mistakes";
 
-/* Page background (soft cream) */
+/* Page background (Light sage) */
 body {
-  background-color: #eef3f8;
+  background-color: #eef3ee;
 }
 
 /* Keep top bar and footer consistent with the page */
 .masthead,
 .page__footer {
-  background-color: #f5f1e8;
+  background-color: #eef3ee;
 }
