@@ -19,6 +19,14 @@ My doctoral research develops unified, contraction-based frameworks for the stab
   <img src="{{ '/assets/images/PL.png' | relative_url }}" alt="" style="width: 50%;">
   <figcaption>Figure 1: Complex delay dynamical network with power leader.</figcaption>
 </figure>
+<figure class="align-center">
+  <img src="{{ '/assets/images/SWN.png' | relative_url }}" alt="" style="width: 50%;">
+  <figcaption>Figure 1: Complex delay dynamical network with power leader.</figcaption>
+</figure>
+<figure class="align-center">
+  <img src="{{ '/assets/images/sync.png' | relative_url }}" alt="" style="width: 50%;">
+  <figcaption>Figure 1: Complex delay dynamical network with power leader.</figcaption>
+</figure>
 ## Publications
 - Chauhan, Y., & Sharma, B. B. (2025). Cluster synchronisation for a class of switched complex dynamical networks with multiple
 time-varying delays using pinning impulsive control strategy. Applied Mathematics and Computation, 513.
