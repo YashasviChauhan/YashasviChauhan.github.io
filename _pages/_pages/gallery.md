@@ -10,16 +10,16 @@ gallery_phd:
     image_path: /assets/images/Phd_1.JPG
     alt: "Ph.D. convocation"
     title: "Ph.D. convocation, NIT Hamirpur, 2025"
-  - url: /assets/images/Phd_2.jpeg
-    image_path: /assets/images/Phd_2.jpeg
+  - url: /assets/images/Phd_2.jpg
+    image_path: /assets/images/Phd_2.jpg
     alt: "Ph.D. defence"
     title: "Thesis defence"
-  - url: /assets/images/Phd_3.JPG
-    image_path: /assets/images/Phd_3.JPG
+  - url: /assets/images/IIsc.JPG
+    image_path: /assets/images/IIsc.JPG
     alt: "Laboratory"
     title: "Laboratory work"
-  - url: /assets/images/Phd_4.jpeg
-    image_path: /assets/images/Phd_4.jpeg
+  - url: /assets/images/Phd_4.jpg
+    image_path: /assets/images/Phd_4.jpg
     alt: "Laboratory"
     title: "Laboratory work"
   - url: /assets/images/Phd_5.JPG
@@ -40,18 +40,18 @@ gallery_conf:
     image_path: /assets/images/conf_3.JPG
     alt: "Conference photo 3"
     title: "Conference photo 3"
-  - url: /assets/images/conclave_1.JPEG
-    image_path: /assets/images/conclave_1.JPEG
+  - url: /assets/images/conclave_1.JPG
+    image_path: /assets/images/conclave_1.JPG
     alt: "Conclave"
     title: "Conclave"
 
 gallery_proj:
-  - url: /assets/images/pro_1.jpeg
-    image_path: /assets/images/pro_1.jpeg
+  - url: /assets/images/pro_1.jpg
+    image_path: /assets/images/pro_1.jpg
     alt: "Project photo 1"
     title: "Project photo 1"
-  - url: /assets/images/pro_2.jpeg
-    image_path: /assets/images/pro_2.jpeg
+  - url: /assets/images/pro_2.jpg
+    image_path: /assets/images/pro_2.jpg
     alt: "Project photo 2"
     title: "Project photo 2"
 ---
