@@ -25,4 +25,5 @@ I am an electronics electrical engineer working on synchronisation of complex ne
 
 - **Email:** [your-email@example.com](mailto:your-email@example.com)
 - **Location:** [City, Country]
-- **Profiles:** see the links in the sidebar (CV, Google Scholar, ORCID, LinkedIn, GitHub)
+
+![Yashasvi Chauhan](/assets/images/portrait.jpg){: .align-center width="500"}
