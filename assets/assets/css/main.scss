@@ -1,15 +1,1 @@
----
-# Front matter: the two --- lines are required
----
 
-@charset "utf-8";
-
-@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
-@import "minimal-mistakes";
-
-html,
-body,
-.masthead,
-.page__footer {
-  background-color: #f5f1e8 !important;
-}
