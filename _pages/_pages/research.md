@@ -11,6 +11,32 @@ Since August 2026, I have been working as a PostDoctral Research Associate-I at 
 
 ## Stability and Synchronization of Complex Networked Systems in Various Coupling Topologies
 My doctoral research develops unified, contraction-based frameworks for the stability and synchronization of complex networked systems across diverse topologies. Using contraction and partial contraction theory, I established exponential convergence guarantees for linear, nonlinear, and chaotic networks—spanning strict-feedback systems with parametric uncertainties, dynamic leader-follower architectures, and time-delayed networks. I extended these results to the cooperative control of multi-robot Lagrangian systems and introduced a pinning impulsive control strategy for cluster synchronization under switching dynamics and coupling delays. Finally, I generalized the framework to discrete-time nonlinear networks, providing rigorous synchronization conditions for modern digital and hybrid control systems.
+<div style="display: flex; flex-wrap: wrap; gap: 1.5em; justify-content: center; align-items: flex-start;">
+
+  <figure style="flex: 1 1 320px; max-width: 48%; margin: 0;">
+    <img src="{{ '/assets/images/NS.png' | relative_url }}" alt="Network with ring, all-to-all, and star topologies" style="width: 100%;">
+    <figcaption style="text-align: center;">Figure 1: Configuration of network with different topologies.</figcaption>
+  </figure>
+
+  <figure style="flex: 1 1 320px; max-width: 48%; margin: 0;">
+    <img src="{{ '/assets/images/PL.png' | relative_url }}" alt="Delayed interconnected network with leader node 0" style="width: 100%;">
+    <figcaption style="text-align: center;">Figure 2: Complex delay dynamical network with power leader.</figcaption>
+  </figure>
+
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 1.5em; justify-content: center; align-items: flex-start;">
+
+  <figure style="flex: 1 1 320px; max-width: 48%; margin: 0;">
+    <img src="{{ '/assets/images/SWN.png' | relative_url }}" alt="Network with ring, all-to-all, and star topologies" style="width: 100%;">
+    <figcaption style="text-align: center;">Figure 1: 30-Node small-world network structure.</figcaption>
+  </figure>
+
+  <figure style="flex: 1 1 320px; max-width: 48%; margin: 0;">
+    <img src="{{ '/assets/images/sync.png' | relative_url }}" alt="Delayed interconnected network with leader node 0" style="width: 100%;">
+    <figcaption style="text-align: center;">Figure 4: State evolution of 30 discrete-time FitzHugh-Nagumo systems.</figcaption>
+  </figure>
+
+</div>
 <figure class="align-center">
   <img src="{{ '/assets/images/NS.png' | relative_url }}" alt="" style="width: 50%;">
   <figcaption>Figure 1: Configuration of network with different topologies.</figcaption>
