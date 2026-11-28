@@ -61,6 +61,7 @@ author:
   name   : "Yashasvi Chauhan"
   avatar : "/assets/images/portrait.png"
   bio    : "My awesome biography constrained to a sentence or two goes here."
+  location: "Delhi, India"
   links:
     - label: "CV"
       icon: "fas fa-fw fa-file-pdf"
