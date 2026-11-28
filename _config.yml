@@ -60,7 +60,7 @@ plugins:
 author:
   name   : "Yashasvi Chauhan"
   avatar : "/assets/images/portrait.png"
-  bio    : "My awesome biography constrained to a sentence or two goes here."
+  bio    : "Nonlinear Control Researcher"
   location: "Delhi, India"
   links:
     - label: "CV"
@@ -81,9 +81,7 @@ author:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/YashasviChauhan"
-    - label: "Email"
-      icon: "fas fa-fw fa-envelope"
-      url: "mailto:yashasvichauhan17@gmail.com"
+
 
 footer:
   links:
