@@ -52,6 +52,7 @@ I am an Electrical & Electronics Engineer focused on nonlinear control systems a
 ## Contact
 
 - **Email:** [yashasvichauhan17@gmail.com](mailto:yashasvichauhan17@gmail.com)
-- **Location:** [Delhi, India]
+- **Phone:** +91 9882516671
+- **Location:** Delhi, India
 
 ![Yashasvi Chauhan](/assets/images/portrait.png){: .align-center width="500"}
