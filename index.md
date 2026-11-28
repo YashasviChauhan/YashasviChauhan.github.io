@@ -50,7 +50,7 @@ I am an electronics electrical engineer working on synchronisation of complex ne
 
 ## Contact
 
-- **Email:** [your-email@example.com](mailto:your-email@example.com)
-- **Location:** [City, Country]
+- **Email:** [your-email@example.com](mailto:yashasvichauhan17@gmail.com)
+- **Location:** [Delhi, India]
 
 ![Yashasvi Chauhan](/assets/images/portrait.png){: .align-center width="500"}
