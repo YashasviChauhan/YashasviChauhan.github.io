@@ -6,7 +6,8 @@ author_profile: true
 classes: wide
 ---
 
-I work on control design for systems that are nonlinear, coupled, delayed and physically constrained. My research establishes unified, contraction-based frameworks for stability under switching, impulsive, and pinning control, advancing high-energy laser (HEL) directed energy systems.
+I work on control design for systems that are nonlinear, coupled, delayed and physically constrained. My doctoral
+work establishes a unified, contraction-based frameworks for stability under switching, impulsive, and pinning control, advancing high-energy laser (HEL) directed energy systems.
 
 ## Research interests
 
