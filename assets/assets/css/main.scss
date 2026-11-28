@@ -1,1 +1,25 @@
+---
+# Front matter: the two --- lines are required
+---
 
+@charset "utf-8";
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+/* Page background */
+html,
+body {
+  background-color: #f5f1e8 !important;
+}
+
+/* Header (top bar) and footer: slightly darker shade */
+.masthead,
+.page__footer {
+  background-color: #e8e1d0 !important;
+}
+
+/* Thin line under the header */
+.masthead {
+  border-bottom: 1px solid #d6cdb8;
+}
