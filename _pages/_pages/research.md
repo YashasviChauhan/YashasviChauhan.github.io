@@ -12,8 +12,9 @@ Since August 2026, I have been working as a PostDoctral Research Associate-I at 
 ## Stability and Synchronization of Complex Networked Systems in Various Coupling Topologies
 My doctoral research develops unified, contraction-based frameworks for the stability and synchronization of complex networked systems across diverse topologies. Using contraction and partial contraction theory, I established exponential convergence guarantees for linear, nonlinear, and chaotic networks—spanning strict-feedback systems with parametric uncertainties, dynamic leader-follower architectures, and time-delayed networks. I extended these results to the cooperative control of multi-robot Lagrangian systems and introduced a pinning impulsive control strategy for cluster synchronization under switching dynamics and coupling delays. Finally, I generalized the framework to discrete-time nonlinear networks, providing rigorous synchronization conditions for modern digital and hybrid control systems.
 <figure class="align-center">
-  <img src="{{ '/assets/images/hel-beam-control.png' | relative_url }}" alt="Block diagram of the HEL beam-control loop" style="width: 70%;">
-  <figcaption>Figure 1: Beam-control architecture with fast steering mirror (tip/tilt) and deformable mirror (wavefront correction).</figcaption>
+  <img src="{{ '/assets/images/NS.png' | relative_url }}" alt="" style="width: 70%;">
+  <figcaption>Figure 1: Configuration of network with different topologies:(a) Ring bidirectional network topology, (b) Global network topology, and (c) Star network topol-
+ogy..</figcaption>
 </figure>
 ## Publications
 - Chauhan, Y., & Sharma, B. B. (2025). Cluster synchronisation for a class of switched complex dynamical networks with multiple
