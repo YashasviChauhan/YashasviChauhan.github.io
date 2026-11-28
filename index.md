@@ -5,7 +5,7 @@ layout: single
 author_profile: true
 ---
 
-I am an electronics electrical engineer working on synchronisation of complex network system using contraction theory high-energy laser (HEL) directed energy systems. My work focuses on unified contraction-based framework for stability and synchronisation under switching, impulsive and pinning control.
+I am an Electrical & Electronics Engineer focused on nonlinear control systems and complex network synchronization. My research establishes unified, contraction-based frameworks for stability under switching, impulsive, and pinning control, advancing high-energy laser (HEL) directed energy systems.
 
 ## Research interests
 
