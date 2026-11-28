@@ -1,5 +1,5 @@
 ---
-title: "Research"
+title: "Research Projects"
 permalink: /research/
 layout: single
 author_profile: true
