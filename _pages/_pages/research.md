@@ -10,7 +10,7 @@ classes: wide
 Since August 2026, I have been working as a PostDoctral Research Associate-I at the Indian Institute of Science (IISc), Bangalore, on a DRDO-sponsored project focused on high-energy laser (HEL) beam pointing and wavefront correction. This project established the coupled beam-control plant—incorporating Fast Steering Mirror (FSM) tip/tilt dynamics, deformable-mirror influence functions, sensor and actuator bandwidth limits, and atmospheric disturbance inputs. To reject beam jitter and maintain line-of-sight pointing accuracy within tight budgets, I designed an LQG controller (combining an LQR regulator with Kalman state estimation) for the FSM inner loop, alongside an adaptive wavefront-control law for the deformable-mirror loop to compensate for turbulence-induced aberrations over long-range propagation. Both loops are currently validated through MATLAB/Simulink simulations, with experimental testing planned next.
 
 ## Stability and Synchronization of Complex Networked Systems in Various Coupling Topologies
-My doctoral research develops unified, contraction-based frameworks for the stability and synchronization of complex networked systems across diverse topologies. Using contraction and partial contraction theory, I established exponential convergence guarantees for linear, nonlinear, and chaotic networks—spanning strict-feedback systems with parametric uncertainties, dynamic leader-follower architectures, and time-delayed networks. I extended these results to the cooperative control of multi-robot Lagrangian systems and introduced a pinning impulsive control strategy for cluster synchronization under switching dynamics and coupling delays. Finally, I generalized the framework to discrete-time nonlinear networks, providing rigorous synchronization conditions for modern digital and hybrid control systems.
+My doctoral research develops unified, contraction-based frameworks for the stability and synchronization of complex networked systems across diverse topologies shown in figures 1 and 2. Using contraction and partial contraction theory, I established exponential convergence guarantees for linear, nonlinear, and chaotic networks—spanning strict-feedback systems with parametric uncertainties, dynamic leader-follower architectures, and time-delayed networks. I extended these results to the cooperative control of multi-robot Lagrangian systems and introduced a pinning impulsive control strategy for cluster synchronization under switching dynamics and coupling delays. Finally, I generalized the framework to discrete-time nonlinear networks, providing rigorous synchronization conditions for modern digital and hybrid control systems.
 <div style="display: flex; flex-wrap: wrap; gap: 1.5em; justify-content: center; align-items: flex-start;">
 
   <figure style="flex: 1 1 320px; max-width: 48%; margin: 0;">
@@ -24,11 +24,12 @@ My doctoral research develops unified, contraction-based frameworks for the stab
   </figure>
 
 </div>
+we demonstrate the stabilization of a delayed discrete-time system, where the designed control strategy successfully mitigates the adverse effects of time delays. we examine the synchronization of a discrete-time FitzHugh–Nagumo (FHN) neural network, confirming the successful application of the synchronization criteria derived analytically.
 <div style="display: flex; flex-wrap: wrap; gap: 1.5em; justify-content: center; align-items: flex-start;">
 
   <figure style="flex: 1 1 320px; max-width: 48%; margin: 0;">
     <img src="{{ '/assets/images/SWN.png' | relative_url }}" alt="Network with ring, all-to-all, and star topologies" style="width: 100%;">
-    <figcaption style="text-align: center;">Figure 1: 30-Node small-world network structure.</figcaption>
+    <figcaption style="text-align: center;">Figure 3: 30-Node small-world network structure.</figcaption>
   </figure>
 
   <figure style="flex: 1 1 320px; max-width: 48%; margin: 0;">
@@ -37,22 +38,7 @@ My doctoral research develops unified, contraction-based frameworks for the stab
   </figure>
 
 </div>
-<figure class="align-center">
-  <img src="{{ '/assets/images/NS.png' | relative_url }}" alt="" style="width: 50%;">
-  <figcaption>Figure 1: Configuration of network with different topologies.</figcaption>
-</figure>
-<figure class="align-center">
-  <img src="{{ '/assets/images/PL.png' | relative_url }}" alt="" style="width: 50%;">
-  <figcaption>Figure 1: Complex delay dynamical network with power leader.</figcaption>
-</figure>
-<figure class="align-center">
-  <img src="{{ '/assets/images/SWN.png' | relative_url }}" alt="" style="width: 50%;">
-  <figcaption>Figure 1: Complex delay dynamical network with power leader.</figcaption>
-</figure>
-<figure class="align-center">
-  <img src="{{ '/assets/images/sync.png' | relative_url }}" alt="" style="width: 50%;">
-  <figcaption>Figure 1: Complex delay dynamical network with power leader.</figcaption>
-</figure>
+
 ## Publications
 - Chauhan, Y., & Sharma, B. B. (2025). Cluster synchronisation for a class of switched complex dynamical networks with multiple
 time-varying delays using pinning impulsive control strategy. Applied Mathematics and Computation, 513.
