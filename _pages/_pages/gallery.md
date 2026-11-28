@@ -4,11 +4,8 @@ permalink: /gallery/
 layout: single
 author_profile: true
 classes: wide
----
 
-This page is under construction. Stay tuned!
-
-allery_phd:
+gallery_phd:
   - url: /assets/images/Phd_1.JPG
     image_path: /assets/images/Phd_1.JPG
     alt: "Ph.D. convocation"
@@ -33,34 +30,30 @@ allery_phd:
 gallery_conf:
   - url: /assets/images/conf_1.JPG
     image_path: /assets/images/conf_1.JPG
-    alt: "Ph.D. convocation"
-    title: "Ph.D. convocation, NIT Hamirpur, 2025"
+    alt: "Conference photo 1"
+    title: "Conference photo 1"
   - url: /assets/images/conf_2.JPG
     image_path: /assets/images/conf_2.JPG
-    alt: "Ph.D. defence"
-    title: "Thesis defence"
+    alt: "Conference photo 2"
+    title: "Conference photo 2"
   - url: /assets/images/conf_3.JPG
     image_path: /assets/images/conf_3.JPG
-    alt: "Laboratory"
-    title: "Laboratory work"
-  - url: /assets/images/Phd_4.jpeg
-    image_path: /assets/images/Phd_4.jpeg
-    alt: "Laboratory"
-    title: "Laboratory work"
+    alt: "Conference photo 3"
+    title: "Conference photo 3"
   - url: /assets/images/conclave_1.JPEG
     image_path: /assets/images/conclave_1.JPEG
-    alt: "Laboratory"
-    title: "Laboratory work"
+    alt: "Conclave"
+    title: "Conclave"
 
 gallery_proj:
   - url: /assets/images/pro_1.jpeg
     image_path: /assets/images/pro_1.jpeg
-    alt: "Laboratory"
-    title: "Laboratory work"
+    alt: "Project photo 1"
+    title: "Project photo 1"
   - url: /assets/images/pro_2.jpeg
     image_path: /assets/images/pro_2.jpeg
-    alt: "Laboratory"
-    title: "Laboratory work"
+    alt: "Project photo 2"
+    title: "Project photo 2"
 ---
 
 ## Ph.D.
@@ -69,7 +62,7 @@ gallery_proj:
 
 ## Conferences
 
-{% include gallery id="gallery_conf" layout="half" caption="Conference presentations." %}
+{% include gallery id="gallery_conf" layout="half" caption="Conference presentations and conclaves." %}
 
 ## Projects
 
