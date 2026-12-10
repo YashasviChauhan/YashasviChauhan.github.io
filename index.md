@@ -41,7 +41,7 @@ work establishes a unified, contraction-based frameworks for stability under swi
 - Chauhan, Y., and Sharma, B. B. (2023). Synchronisation of an interconnected network of nonlinear systems with Lipschitz nonlinear coupling using a contraction approach. *Journal of Control and Decision*.
 - Chauhan, Y., and Sharma, B. B. (2025). Global synchronization of delayed discrete-time networks using a discrete contraction approach. *IEEE TENCON 2025*.
 
-12 peer-reviewed publications in total (5 journal, 7 conference), plus 1 under review. Full list on the [Research page](/research/) and [ORCID](https://orcid.org/0000-0003-3508-6679).
+12 peer-reviewed publications in total (5 journal, 7 conference), plus 1 under review. Full list on the [publications page](/publications/) and [Google scholar](https://scholar.google.com/citations?user=Mr-3TBQAAAAJ&hl=en).
 
 ## Service and skills
 
