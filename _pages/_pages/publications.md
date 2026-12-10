@@ -10,7 +10,6 @@ Profiles: [Google Scholar](https://scholar.google.com/citations?user=Mr-3TBQAAAA
 
 ## Journal articles
 - **[J1]** Chauhan, Y., & Sharma, B. B. (2025). [Cluster synchronisation for a class of switched complex dynamical networks with multiple time-varying delays using pinning impulsive control strategy](https://www.sciencedirect.com/science/article/abs/pii/S0096300325005132?via%3Dihub). *Applied Mathematics and Computation*, 513.
-- **[J1]** Chauhan, Y., & Sharma, B. B. (2025). Cluster synchronisation for a class of switched complex dynamical networks with multiple time-varying delays using pinning impulsive control strategy. *Applied Mathematics and Computation*, 513.
 - **[J2]** Chauhan, Y., & Sharma, B. B. (2023). Synchronisation of interconnected network of nonlinear systems with Lipschitz nonlinear coupling using contraction approach. *Journal of Control and Decision*, 1–15.
 - **[J3]** Chauhan, Y., & Sharma, B. B. ([add year]). Cluster synchronization in switched complex dynamical networks using delayed pinning impulsive control. *Iranian Journal of Science and Technology, Transactions of Electrical Engineering*, 1–22.
 - **[J4]** Chauhan, Y., & Sharma, B. B. (2022). Synchronisation results for an interconnected network of nonlinear systems with diffusive nonlinear coupling using contraction. *Journal of Applied Nonlinear Dynamics*, 11(2), 1–19.
