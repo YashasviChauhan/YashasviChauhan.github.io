@@ -17,7 +17,7 @@ Profiles: [Google Scholar](https://scholar.google.com/citations?user=Mr-3TBQAAAA
 
 ## Peer-reviewed conference proceedings
 
-- **[C1]** Chauhan, Y., & Sharma, B. B. (2025). [Global synchronization of delayed discrete-time networks using discrete contraction approach](https://doi.org/10.1109/TENCON66050.2025.11375032). *TENCON 2025 — IEEE Region 10 Conference*, Malaysia.
+- **[C1]** Chauhan, Y., & Sharma, B. B. (2025, October). [Global synchronization of delayed discrete-time networks using discrete contraction approach](https://doi.org/10.1109/TENCON66050.2025.11375032). *TENCON 2025 — IEEE Region 10 Conference*, Malaysia.
 - **[C2]** Chauhan, Y., & Sharma, B. B. (2023, December). [Pinning impulsive synchronisation of complex delayed dynamical network with power leader](https://doi.org/10.1109/ICC61519.2023.10442176). *2023 Ninth Indian Control Conference (ICC)*, 150–155. IEEE.
 - **[C3]** Chauhan, Y., & Sharma, B. B. (2023, October). [Contraction based synchronisation of complex delayed dynamical network with power leader](https://doi.org/10.1109/TENCON58879.2023.10322362). *TENCON 2023 — IEEE Region 10 Conference*, 426–431. IEEE.
 - **[C4]** Jaiswal, A. K., Chauhan, Y., & Sharma, B. B. (2023, April). [Cluster synchronization conditions for coupled network of a class of nonlinear systems using partial contraction](https://doi.org/10.1109/PICC57976.2023.10142782). *2023 International Conference on Power, Instrumentation, Control and Computing (PICC)*, 1–6. IEEE.
